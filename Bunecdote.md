@@ -49,6 +49,18 @@ This symbol is for adding text to the center column.
 symbol: `\` <br>
 This symbol appends text to the previous text box. This allows for delayed sentances and also lets
 you have sentances on multiple lines for visual clarity when scripting
+# set name 
+symbol: `~` <br>
+this adds a smaller peice of text above the next piece of text that will be printed.
+```
+~ evil guy
+" muahaha im eeeevil!
+% .5
+\ listen to my evil plan, normal dan!!!
+
+~ normal dan
+" can you just not?
+```
 # multiple choices
 symbols: `# (` ... `)`, `*` <br>
 declaring multiple choice options stops the program untill the user clicks one of the options. Declaring
